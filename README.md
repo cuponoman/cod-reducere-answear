@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [cod promotional Answear](https://cuponoman.ro/magazin/answear), [cod reducere Answear](https://cuponoman.ro/magazin/answear), [voucher Answear](https://cuponoman.ro/magazin/answear), [cupon Answear](https://cuponoman.ro/magazin/answear) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/answear](https://cuponoman.ro/magazin/answear)...
